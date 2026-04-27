@@ -239,6 +239,7 @@ def call_backend(prompt: str) -> dict:
         "chatId": st.session_state.chat_id,
         "phone_number": "streamlit_user",   # placeholder identifier
         "message": prompt,
+        "api_key": st.session_state.api_key,  # include API key if the backend requires it
     }
 
     # `raise_for_status()` turns HTTP 4xx/5xx into Python exceptions,
